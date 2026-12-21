@@ -1,0 +1,8 @@
+interface:
+  display_name: "Three.js 微缩箱庭世界营造与交付"
+  short_description: "从参考图按七阶流水线独立构建可交互 Three.js 微缩小镇，内置画质校准、排障与网页/B站 Toy 双端轻量打包"
+  brand_color: "#D97706"
+  default_prompt: "使用 $threejs-miniature-world 按七阶流程规划并搭建可交互的 Three.js 微缩箱庭世界。"
+
+policy:
+  allow_implicit_invocation: true
